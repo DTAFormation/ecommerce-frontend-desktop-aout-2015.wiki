@@ -1,9 +1,25 @@
+Authentification
+===
 * USA001 - En tant qu'administrateur, je peux m'authentifier pour administrer les données
+
+Gestion des produits
+===
 * USA002 - En tant qu'administrateur, je peux accéder à la liste des produits
 * USA003 - En tant qu'administrateur, je peux créer un produit
 * USA004 - En tant qu'administrateur, je peux modifier les informations d'un produit
 * USA005 - En tant qu'administrateur, je peux supprimer un produit
+
+Gestion des clients
+===
 * USA006 - En tant qu'administrateur, je peux accéder à la liste des clients
+* USA007 - En tant qu'administrateur, je peux créer un client
 * USA008 - En tant qu'administrateur, je peux modifier les informations d'un client
-* USA009 - En tant qu'administrateur, je peux accéder à la liste des commandes
-* USA010 - En tant qu'administrateur, je peux annuler une commande
+* USA009 - En tant qu'administrateur, je peux supprimer un client
+
+Gestion des commandes
+===
+* USA010 - En tant qu'administrateur, je peux accéder à la liste des commandes
+* USA011 - En tant qu'administrateur, je peux annuler une commande
+* USA012 - En tant qu'administrateur, je peux supprimer une commande
+* USA013 - En tant qu'administrateur, je peux modifier le contenu d'une commande
+
