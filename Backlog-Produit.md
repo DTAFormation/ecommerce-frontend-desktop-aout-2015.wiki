@@ -28,3 +28,4 @@ Analytics
 * USA014 - En tant qu'administrateur, je peux visualiser les meilleurs clients
 * USA015 - En tant qu'administrateur, je peux visualiser les produits les plus vendus
 * USA016 - En tant qu'administrateur, je peux visualiser les clients ayant acheté un produit donné
+* USA017 - En tant qu'administrateur, je peux visualiser sous la forme d'un histogramme les ventes réparties par mois de l'année en cours
