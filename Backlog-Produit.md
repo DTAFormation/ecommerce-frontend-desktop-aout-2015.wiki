@@ -5,9 +5,9 @@ Profil
 Gestion des produits
 ===
 * [USA002](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/2) - En tant qu'administrateur, je peux accéder à la liste des produits
-* USA003 - En tant qu'administrateur, je peux créer un produit
-* USA004 - En tant qu'administrateur, je peux modifier les informations d'un produit
-* USA005 - En tant qu'administrateur, je peux supprimer un produit
+* [USA003](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/3) - En tant qu'administrateur, je peux créer un produit
+* [USA004](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/4)  - En tant qu'administrateur, je peux modifier les informations d'un produit
+* [USA005](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/5)  - En tant qu'administrateur, je peux supprimer un produit
 
 Gestion des clients
 ===
