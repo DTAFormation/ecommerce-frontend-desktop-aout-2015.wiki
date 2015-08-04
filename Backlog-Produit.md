@@ -1,4 +1,4 @@
-Authentification
+Profil
 ===
 * USA001 - En tant qu'administrateur, je peux m'authentifier pour administrer les données
 
