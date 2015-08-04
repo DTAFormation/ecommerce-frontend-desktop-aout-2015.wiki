@@ -23,3 +23,8 @@ Gestion des commandes
 * USA012 - En tant qu'administrateur, je peux supprimer une commande
 * USA013 - En tant qu'administrateur, je peux modifier le contenu d'une commande
 
+Analytics
+===
+* USA014 - En tant qu'administrateur, je peux visualiser les meilleurs clients
+* USA015 - En tant qu'administrateur, je peux visualiser les produits les plus vendus
+* USA016 - En tant qu'administrateur, je peux visualiser les clients ayant acheté un produit donné
