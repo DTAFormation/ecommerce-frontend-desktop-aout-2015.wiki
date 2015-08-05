@@ -2,6 +2,7 @@ Authentification
 ===
 * [USA005](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/1) - En tant qu'administrateur, je peux m'authentifier pour administrer les données
 * [USA005](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/1) - En tant qu'administrateur, je peux m'authentifier pour administrer les données
+* [USA005](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/1) - En tant qu'administrateur, je peux m'authentifier pour administrer les données
 
 Gestion des produits
 ===
