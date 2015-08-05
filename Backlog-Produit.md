@@ -1,5 +1,6 @@
-Profil
+Authentification
 ===
+* [USA005](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/1) - En tant qu'administrateur, je peux m'authentifier pour administrer les données
 * [USA005](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/1) - En tant qu'administrateur, je peux m'authentifier pour administrer les données
 
 Gestion des produits
@@ -11,21 +12,20 @@ Gestion des produits
 
 Gestion des clients
 ===
-* [USA002] - En tant qu'administrateur, je peux accéder à la liste des clients
-* [USA002] - En tant qu'administrateur, je peux créer un client
-* [USA008] - En tant qu'administrateur, je peux modifier les informations d'un client
-* [USA009] - En tant qu'administrateur, je peux supprimer un client
+* [USA002-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/6) - En tant qu'administrateur, je peux accéder à la liste des clients
+* [USA002-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/7) - En tant qu'administrateur, je peux créer un client
+* [USA002-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/8) - En tant qu'administrateur, je peux modifier les informations d'un client
+* [USA002-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/9) - En tant qu'administrateur, je peux supprimer un client
 
 Gestion des commandes
 ===
-* [USA010] - En tant qu'administrateur, je peux accéder à la liste des commandes
-* [USA011] - En tant qu'administrateur, je peux annuler une commande
-* [USA012] - En tant qu'administrateur, je peux supprimer une commande
-* [USA013] - En tant qu'administrateur, je peux modifier le contenu d'une commande
+* [USA003-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/10) - En tant qu'administrateur, je peux accéder à la liste des commandes
+* [USA003-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/11) - En tant qu'administrateur, je peux supprimer une commande
+* [USA003-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/12) - En tant qu'administrateur, je peux rechercher une commande unique
 
 Analytics
 ===
-* [USA014] - En tant qu'administrateur, je peux visualiser les meilleurs clients
-* [USA015] - En tant qu'administrateur, je peux visualiser les produits les plus vendus
-* [USA016] - En tant qu'administrateur, je peux visualiser les clients ayant acheté un produit donné
-* [USA017] - En tant qu'administrateur, je peux visualiser sous la forme d'un histogramme les ventes réparties par mois de l'année en cours
+* [USA004-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/13) - En tant qu'administrateur, je peux visualiser les meilleurs clients
+* [USA004-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/14) - En tant qu'administrateur, je peux visualiser les produits les plus vendus
+* [USA004-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/15) - En tant qu'administrateur, je peux visualiser les clients ayant acheté un produit donné
+* [USA004-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/16) - En tant qu'administrateur, je peux visualiser sous la forme d'un histogramme les ventes réparties par mois de l'année en cours
