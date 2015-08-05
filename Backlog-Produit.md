@@ -1,8 +1,9 @@
 Authentification
 ===
-* [USA005](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/1) - En tant qu'administrateur, je peux m'authentifier pour administrer les données
-* [USA005](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/1) - En tant qu'administrateur, je peux m'authentifier pour administrer les données
-* [USA005](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/1) - En tant qu'administrateur, je peux m'authentifier pour administrer les données
+* [USA005-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/1) - En tant qu'administrateur, je peux accéder à la page d'authentification
+* [USA005-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/17) - En tant qu'administrateur, je peux m'identifier en tant qu'administrateur avec un mot de passe et un loggin
+* [USA005-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/18) - En tant qu'administrateur, je souhaite pouvoir accéder à la page d'administration
+* [USA005-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/19) - En tant qu'administrateur, je peux déconnecter et retourner à la page d'authentification
 
 Gestion des produits
 ===
