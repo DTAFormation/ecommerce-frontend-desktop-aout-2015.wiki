@@ -3,7 +3,7 @@ Authentification
 * [USA005-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/6) - En tant qu'administrateur, je peux accéder à la page d'authentification
 * [USA005-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/7) - En tant qu'administrateur, je peux m'identifier en tant qu'administrateur avec un mot de passe et un loggin
 * [USA005-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/8) - En tant qu'administrateur, je souhaite pouvoir accéder à la page d'administration
-* [USA005-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/9) - En tant qu'administrateur, je peux déconnecter et retourner à la page d'authentification
+* [USA005-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/9) - En tant qu'administrateur, je peux me déconnecter et retourner à la page d'authentification
 
 Gestion des produits
 ===
@@ -15,8 +15,8 @@ Gestion des produits
 
 Gestion des clients
 ===
-* [USA002-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/10) - En tant qu'administrateur, je peux accéder à la liste des clients
 * [USA002-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/11) - En tant qu'administrateur, je peux créer un client
+* [USA002-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/10) - En tant qu'administrateur, je peux accéder à la liste des clients
 * [USA002-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/12) - En tant qu'administrateur, je peux modifier les informations d'un client
 * [USA002-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/13) - En tant qu'administrateur, je peux supprimer un client
 
