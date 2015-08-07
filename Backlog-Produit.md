@@ -19,6 +19,7 @@ Gestion des clients
 * [USA002-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/10) - En tant qu'administrateur, je peux accéder à la liste des clients
 * [USA002-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/12) - En tant qu'administrateur, je peux modifier les informations d'un client
 * [USA002-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/13) - En tant qu'administrateur, je peux supprimer un client
+* [USA002-05](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/23) - En tant qu'administrateur, je souhaite pouvoir rechercher un client par mot clé
 
 Gestion des commandes
 ===
