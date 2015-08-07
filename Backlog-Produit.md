@@ -7,10 +7,11 @@ Authentification
 
 Gestion des produits
 ===
-* [USA001-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/2) - En tant qu'administrateur, je peux accéder à la liste des produits
 * [USA001-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/3) - En tant qu'administrateur, je peux créer un produit
 * [USA001-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/4)  - En tant qu'administrateur, je peux modifier les informations d'un produit
 * [USA001-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/5)  - En tant qu'administrateur, je peux supprimer un produit
+* [USA001-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/2) - En tant qu'administrateur, je peux accéder à la liste des produits
+* [USA001-05](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/22) - En tant qu'administrateur, je souhaite pouvoir rechercher un produit par mot clé
 
 Gestion des clients
 ===
