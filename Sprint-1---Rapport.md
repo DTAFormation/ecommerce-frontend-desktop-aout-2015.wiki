@@ -17,7 +17,7 @@ US Validées
 US Non-Validées
 ===
 * [USA003-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/15)
-    *
+    *aaaaaaaa
 * [USA003-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/14)
 * [USA002-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/11)
 * [USA002-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/10)
