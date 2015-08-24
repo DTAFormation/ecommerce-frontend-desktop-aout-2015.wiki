@@ -7,6 +7,7 @@ Authentification
 * [USA005-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/7) - En tant qu'administrateur, je peux m'identifier en tant qu'administrateur avec un mot de passe et un login
 * [USA005-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/8) - En tant qu'administrateur, je souhaite pouvoir accéder à la page d'administration
 * [USA005-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/9) - En tant qu'administrateur, je peux me déconnecter et retourner à la page d'authentification
+* [USA005-05](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/21) - En tant qu'administrateur, je souhaite pouvoir accéder à l'accueil et aux diverses fonctionnalités par le biais d'une navbar
 
 Gestion des produits
 ===
