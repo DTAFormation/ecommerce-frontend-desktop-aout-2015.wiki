@@ -35,3 +35,7 @@ Analytics
 * [USA004-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/18) - En tant qu'administrateur, je peux visualiser les produits les plus vendus
 * [USA004-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/19) - En tant qu'administrateur, je peux visualiser les clients ayant acheté un produit donné
 * [USA004-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/20) - En tant qu'administrateur, je peux visualiser sous la forme d'un histogramme les ventes réparties par mois de l'année en cours
+
+Technique
+===
+* [USA006-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/26) - Exemple de test Protactor
