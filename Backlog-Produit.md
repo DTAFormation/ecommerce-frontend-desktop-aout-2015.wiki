@@ -26,6 +26,7 @@ Gestion des commandes
 * [USA003-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/14) - En tant qu'administrateur, je peux accéder à la liste des commandes
 * [USA003-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/15) - En tant qu'administrateur, je peux supprimer une commande
 * [USA003-03](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/16) - En tant qu'administrateur, je peux rechercher une commande unique
+* [USA003-04](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/24) - En tant qu'administrateur, je peux afficher les détails d'une commande
 
 Analytics
 ===
