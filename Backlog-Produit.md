@@ -39,3 +39,4 @@ Analytics
 Technique
 ===
 * [USA006-01](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/26) - Exemple de test Protactor
+* [USA006-02](https://github.com/DTAFormation/ecommerce-frontend-desktop/issues/27) - automatiser le lancement des test lors de la première exécution de "grunt serve"
