@@ -19,3 +19,7 @@ Le projet est découpé en 3 parties :
 - Gestion de librairie : npm, bower
 
 ## III) Les Fonctionnalités
+### 1) Gestion des Produits
+### 2) Gestion des Clients
+### 3) Gestion des Commandes
+### 3) Les statistiques
