@@ -13,10 +13,7 @@ Sur cette page l'utilisateur peut choisir ce qu'il veut voir dans 2 menus :
 - la barre de navigation,
 - dans la page d'accueil.
 
-## 3) Page d'accueil
-### a) La barre de navigation
-### b) Dans la page d'accueil
-
+## 3) Barre de navigation
 ## 4) Administrer Produits
 ## 5) Administrer Clients
 ## 6) Administrer Commandes
