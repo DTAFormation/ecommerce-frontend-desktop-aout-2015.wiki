@@ -10,5 +10,12 @@ Le projet est découpé en 3 parties :
 - ecommerce-frontend-mobile ([lien](https://github.com/DTAFormation/ecommerce-frontend-mobile))
 - ecommerce-backend ([lien](https://github.com/DTAFormation/ecommerce-backend))
 
-## II) Outils utilisés
+## II) Les Outils utilisés
+
+- langage : HTML, CSS, AngularJS
+- Intégration continue : Jenkins, Sonar
+- Test : protractor, Karma, Jasmine,
+- Tâches automatisés : Grunt 
+- Gestion de librairie : npm, bower
+
 ## III) Les Fonctionnalités
