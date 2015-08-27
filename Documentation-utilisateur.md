@@ -11,7 +11,10 @@ La page d'accueil apparaît.
 
 Sur cette page l'utilisateur peut choisir ce qu'il veut voir dans 2 menus : 
 - la barre de navigation,
-- la page d'accueil.
+- dans la page d'accueil.
+
+### a) La barre de navigation
+### b) Dans la page d'accueil
 
 ## 3) Administrer Produits
 ## 4) Administrer Clients
