@@ -22,16 +22,23 @@ Le projet est découpé en 3 parties :
 ### 1) Gestion des Produits
 
 - Afficher les produits
+- Voir les détails d'un produit
+- Modifier un produit
+- Supprimer un produit
 - Créer un produit
 
 ### 2) Gestion des Clients
 
 - Afficher les clients
+- Voir les détails d'un client
+- Modifier un client
+- Supprimer un client
 - Créer un client
 
 ### 3) Gestion des Commandes
 
-- Afficher les commandes
+- Afficher les commandes selon leur état
+- Afficher les détails d'une commande
 - Rechercher les commandes par ID
 
 ### 3) Les statistiques
@@ -40,3 +47,4 @@ Le projet est découpé en 3 parties :
 - Afficher les 10 produits les plus vendus
 - Afficher diagramme camembert pour la répartition des ventes
 - Afficher histogrammes pour le chiffre d'affaire mensuel et le volume de vente mensuel pour l'année en cours
+- Afficher les meilleurs clients pour un produit
