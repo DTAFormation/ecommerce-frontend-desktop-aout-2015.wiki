@@ -16,10 +16,27 @@ Le projet est découpé en 3 parties :
 - Intégration continue : Jenkins, Sonar
 - Test : protractor, Karma, Jasmine,
 - Tâches automatisés : Grunt 
-- Gestion de librairie : npm, bower
+- Gestion de librairies : npm, bower
 
 ## III) Les Fonctionnalités
 ### 1) Gestion des Produits
+
+- Afficher les produits
+- Créer un produit
+
 ### 2) Gestion des Clients
+
+- Afficher les clients
+- Créer un client
+
 ### 3) Gestion des Commandes
+
+- Afficher les commandes
+- Rechercher les commandes par ID
+
 ### 3) Les statistiques
+
+- Afficher les 10 meilleurs clients selon le nombre de commande ou les dépenses
+- Afficher les 10 produits les plus vendus
+- Afficher diagramme camembert pour la répartition des ventes
+- Afficher histogrammes pour le chiffre d'affaire mensuel et le volume de vente mensuel pour l'année en cours
