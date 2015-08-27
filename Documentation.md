@@ -26,6 +26,7 @@ Le projet est découpé en 3 parties :
 - Modifier un produit
 - Supprimer un produit
 - Créer un produit
+- Rechercher un produit par son id
 
 ### 2) Gestion des Clients
 
@@ -34,12 +35,13 @@ Le projet est découpé en 3 parties :
 - Modifier un client
 - Supprimer un client
 - Créer un client
+- Rechercher un client par son id
 
 ### 3) Gestion des Commandes
 
 - Afficher les commandes selon leur état
 - Afficher les détails d'une commande
-- Rechercher les commandes par ID
+- Rechercher une commande par son ID
 
 ### 3) Les statistiques
 
