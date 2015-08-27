@@ -43,7 +43,7 @@ Le projet est découpé en 3 parties :
 - Afficher les détails d'une commande
 - Rechercher une commande par son ID
 
-### 3) Les statistiques
+### 4) Les statistiques
 
 - Afficher les 10 meilleurs clients selon le nombre de commande ou les dépenses
 - Afficher les 10 produits les plus vendus
