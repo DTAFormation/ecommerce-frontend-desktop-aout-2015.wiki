@@ -8,6 +8,11 @@ L'utilisateur doit entrer son login et son mot de passe et appuyer sur le bouton
 La page d'accueil apparaît.
  
 ## 2) Page d'accueil
+
+Sur cette page l'utilisateur peut choisir ce qu'il veut voir dans 2 menus : 
+- la barre de navigation,
+- la page d'accueil.
+
 ## 3) Administrer Produits
 ## 4) Administrer Clients
 ## 5) Administrer Commandes
